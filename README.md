@@ -30,8 +30,4 @@ python encrypt.py decrypt example.txt.enc mypassword
 - Encrypted file: example.txt.enc
 - Decrypted file: example.txt
 
-## Limitations
-
-- No password validation
-- No error handling for wrong passwords
-- Not intended for production use
+## Just for Practice
